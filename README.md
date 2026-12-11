@@ -1,2 +1,2 @@
 # testing
-Used for testing
+Used for testing or connection
